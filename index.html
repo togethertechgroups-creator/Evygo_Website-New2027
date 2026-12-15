@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Home | EVYGO - Electric Bike Rental</title>
+    <link rel="icon" href="images/logocircle.png" type="image/gif" sizes="16x16">
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="EVYGO - Electric Bike Rental" name="description">
+    <meta content="electric bike rental, ev bikes, green mobility, delivery bike rental" name="keywords">
+    <meta content="EvyGo" name="author">
+    
+    <!-- CSS Files ================================================== -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" id="bootstrap">
+    <link href="css/plugins.css" rel="stylesheet" type="text/css">
+    <link href="css/swiper.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/coloring.css" rel="stylesheet" type="text/css">
+    <!-- Color Scheme & Modern UI -->
+    <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css">
+    <link href="css/modern-home.css?v=18" rel="stylesheet" type="text/css">
+    <link href="css/scroll-animations.css?v=1" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Model Viewer for 3D Interactive Bike -->
+    <script type="module" src="js/model-viewer.min.js"></script>
+</head>
+
+<body>
+    <!-- Floating Contact Actions -->
+    <div class="modern-float-contact">
+        <a href="tel:9940241915" rel="nofollow" class="modern-float-btn call" title="Call Us">
+            <i class="fa fa-phone"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=919940241915&amp;text=Hi,%20I%20would%20like%20to%20know%20about%20the%20EvyGo%20Bike%20Rent!" class="modern-float-btn whatsapp" target="_blank" title="WhatsApp Us">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <div id="wrapper">
+        <div class="float-text show-on-scroll">
+            <span><a href="#">Scroll to top</a></span>
+        </div>
+        <div class="scrollbar-v show-on-scroll"></div>
+        
+        <!-- Preloader -->
+        <div id="de-loader"></div>
+
+        <!-- ============================================================
+             1. HEADER & HERO SECTION (Exact VIDA-Style Clean Studio Layout)
+             ============================================================ -->
+        <header class="modern-header vida-top-header">
+            <div class="modern-nav-bar">
+                <div class="de-flex">
+                    <!-- Logo -->
+                    <div id="logo">
+                        <a href="index.html">
+                            <img src="images/evgo/logo.png" alt="EVYGO">
+                        </a>
+                    </div>
+
+                    <!-- Main Menu -->
+                    <div class="header-col-mid d-none d-lg-block">
+                        <ul id="mainmenu" class="pill-nav-menu">
+                            <li><a class="menu-item active" href="index.html">Home</a></li>
+                            <li><a class="menu-item" href="ev-rentals.html">EV Rentals</a></li>
+                            <li><a class="menu-item" href="for-riders.html">For Riders</a></li>
+                            <li><a class="menu-item" href="investment.html">Investment</a></li>
+                            <li class="nav-has-dropdown">
+                                <a class="menu-item nav-dropdown-toggle" href="about.html">
+                                    Company <i class="fa-solid fa-chevron-down nav-caret"></i>
+                                </a>
+                                <ul class="nav-dropdown-menu">
+                                    <li><a href="about.html">About Us</a></li>
+                                    <li><a href="services.html">Services</a></li>
+                                    <li><a href="contact.html">Contact Us</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact & Action -->
+                    <div class="modern-header-contact">
+                        <a href="tel:+919940241915" class="modern-btn-pill-dark">
+                            Rent Now <i class="fa fa-arrow-right"></i>
+                        </a>
+                        <span id="menu-btn" class="d-lg-none"></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="modern-hero-section studio-hero" id="studioHero">
+            <div class="container studio-stage-container">
+                <div class="studio-split-grid">
+                    <!-- Left Side: Editorial Headline & Primary CTA -->
+                    <div class="studio-hero-left">
+                        <div class="studio-brand-pill">
+                            <img src="images/evgo/logo.png" alt="EVYGO">
+                            <span>CHENNAI'S EV RENTAL</span>
+                        </div>
+                        <p class="studio-eyebrow">RECOGNIZED AS THE</p>
+                        <h1 class="studio-display-title">
+                            <span>MOST TRUSTED</span>
+                            <span>EV BIKE RENTAL</span>
+                        </h1>
+                        <p class="studio-side-desc">
+                            Zero fuel costs, swappable batteries, and flexible weekly plans built for daily commuters &amp; delivery partners.
+                        </p>
+                        <div class="studio-side-cta">
+                            <a href="contact.html" class="studio-btn-primary">
+                                Book a Ride <i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Center: Open Unobstructed Window for the 4K Blue & White Scooters -->
+                    <div class="studio-hero-center-gap" aria-hidden="true"></div>
+
+                    <!-- Right Side: Key Highlights & Plans CTA -->
+                    <div class="studio-hero-right">
+                        <p class="studio-eyebrow">BUILT FOR EVERYDAY</p>
+                        <h2 class="studio-right-title">
+                            <span>RIDE SMART.</span>
+                            <span>SAVE MORE.</span>
+                        </h2>
+
+                        <div class="studio-right-specs">
+                            <div class="studio-right-spec-item">
+                                <span class="spec-val">25 Km/h</span>
+                                <span class="spec-lbl">Smooth City Top Speed</span>
+                            </div>
+                            <div class="studio-right-spec-item">
+                                <span class="spec-val">360 WH</span>
+                                <span class="spec-lbl">Quick Swappable Battery</span>
+                            </div>
+                            <div class="studio-right-spec-item">
+                                <span class="spec-val">Hub Motor</span>
+                                <span class="spec-lbl">Zero Fuel · Low Maintenance</span>
+                            </div>
+                        </div>
+
+                        <div class="studio-side-cta studio-side-cta-right">
+                            <a href="services.html" class="studio-btn-ghost">
+                                Explore Plans <i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             1B. INFINITE PARTNER LOGOS MARQUEE (Right After Hero)
+             ============================================================ -->
+        <section class="partner-logos-strip" aria-label="Delivery platform partners">
+            <div class="container">
+                <p class="partner-logos-label">RIDERS POWERING DELIVERIES ACROSS INDIA'S TOP PLATFORMS</p>
+            </div>
+            <div class="partner-marquee-viewport">
+                <div class="partner-marquee-track">
+                    <!-- Set 1 (9 partner logos x 2 for seamless fill on ultra-wide & 4K screens) -->
+                    <div class="partner-marquee-group">
+                        <div class="partner-logo-item"><img src="demo/swiggy-com-brandmark.svg" alt="Swiggy"></div>
+                        <div class="partner-logo-item"><span class="partner-logo-zomato"><img src="demo/zomato-com-brandmark.webp" alt="Zomato"></span></div>
+                        <div class="partner-logo-item"><img src="demo/blinkit-com-brandmark.svg" alt="Blinkit"></div>
+                        <div class="partner-logo-item"><img src="demo/bigbasket-com-brandmark.svg" alt="BigBasket" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/instamart-in-brandmark.png" alt="Instamart"></div>
+                        <div class="partner-logo-item"><img src="demo/images.png" alt="Porter" class="logo-porter"></div>
+                        <div class="partner-logo-item"><img src="demo/flipkart-brandmark.png" alt="Flipkart" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/jiomart-brandmark.png" alt="JioMart"></div>
+                        <div class="partner-logo-item"><img src="demo/rapido-brandmark.png" alt="Rapido" class="logo-rapido"></div>
+                        <div class="partner-logo-item"><img src="demo/swiggy-com-brandmark.svg" alt="Swiggy"></div>
+                        <div class="partner-logo-item"><span class="partner-logo-zomato"><img src="demo/zomato-com-brandmark.webp" alt="Zomato"></span></div>
+                        <div class="partner-logo-item"><img src="demo/blinkit-com-brandmark.svg" alt="Blinkit"></div>
+                        <div class="partner-logo-item"><img src="demo/bigbasket-com-brandmark.svg" alt="BigBasket" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/instamart-in-brandmark.png" alt="Instamart"></div>
+                        <div class="partner-logo-item"><img src="demo/images.png" alt="Porter" class="logo-porter"></div>
+                        <div class="partner-logo-item"><img src="demo/flipkart-brandmark.png" alt="Flipkart" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/jiomart-brandmark.png" alt="JioMart"></div>
+                        <div class="partner-logo-item"><img src="demo/rapido-brandmark.png" alt="Rapido" class="logo-rapido"></div>
+                    </div>
+                    <!-- Set 2 (Identical duplicate for continuous -50% loop) -->
+                    <div class="partner-marquee-group" aria-hidden="true">
+                        <div class="partner-logo-item"><img src="demo/swiggy-com-brandmark.svg" alt="Swiggy"></div>
+                        <div class="partner-logo-item"><span class="partner-logo-zomato"><img src="demo/zomato-com-brandmark.webp" alt="Zomato"></span></div>
+                        <div class="partner-logo-item"><img src="demo/blinkit-com-brandmark.svg" alt="Blinkit"></div>
+                        <div class="partner-logo-item"><img src="demo/bigbasket-com-brandmark.svg" alt="BigBasket" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/instamart-in-brandmark.png" alt="Instamart"></div>
+                        <div class="partner-logo-item"><img src="demo/images.png" alt="Porter" class="logo-porter"></div>
+                        <div class="partner-logo-item"><img src="demo/flipkart-brandmark.png" alt="Flipkart" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/jiomart-brandmark.png" alt="JioMart"></div>
+                        <div class="partner-logo-item"><img src="demo/rapido-brandmark.png" alt="Rapido" class="logo-rapido"></div>
+                        <div class="partner-logo-item"><img src="demo/swiggy-com-brandmark.svg" alt="Swiggy"></div>
+                        <div class="partner-logo-item"><span class="partner-logo-zomato"><img src="demo/zomato-com-brandmark.webp" alt="Zomato"></span></div>
+                        <div class="partner-logo-item"><img src="demo/blinkit-com-brandmark.svg" alt="Blinkit"></div>
+                        <div class="partner-logo-item"><img src="demo/bigbasket-com-brandmark.svg" alt="BigBasket" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/instamart-in-brandmark.png" alt="Instamart"></div>
+                        <div class="partner-logo-item"><img src="demo/images.png" alt="Porter" class="logo-porter"></div>
+                        <div class="partner-logo-item"><img src="demo/flipkart-brandmark.png" alt="Flipkart" class="logo-tall"></div>
+                        <div class="partner-logo-item"><img src="demo/jiomart-brandmark.png" alt="JioMart"></div>
+                        <div class="partner-logo-item"><img src="demo/rapido-brandmark.png" alt="Rapido" class="logo-rapido"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             2. SCROLL-DRIVEN EDITION SHOWCASE (Right-to-Center Glide)
+             ============================================================ -->
+        <section class="scooter-scroll-section" id="scooterScrollSection">
+            <div class="scooter-scroll-sticky" id="scooterScrollSticky">
+                <!-- Subtle Champagne-Gold Geometric Peaks Backdrop (Matching Reference) -->
+                <div class="scooter-scroll-peaks" aria-hidden="true">
+                    <svg viewBox="0 0 1440 520" preserveAspectRatio="none">
+                        <defs>
+                            <linearGradient id="goldPeakGrad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#f7e3b5" stop-opacity="0.62" />
+                                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <polygon points="80,520 310,70 540,520" fill="url(#goldPeakGrad)" />
+                        <polygon points="480,520 720,40 960,520" fill="url(#goldPeakGrad)" />
+                        <polygon points="900,520 1130,70 1360,520" fill="url(#goldPeakGrad)" />
+                    </svg>
+                </div>
+
+                <!-- Centered Editorial Title -->
+                <div class="container scooter-scroll-header">
+                    <h2 class="scooter-scroll-title">Presenting the EVYGO Stealth Edition</h2>
+                    <p class="scooter-scroll-subtitle">Knight Black Electric Series</p>
+                </div>
+
+                <!-- Scroll-Animated Scooter Track (Glides from Right -> Center) -->
+                <div class="scooter-scroll-stage">
+                    <div class="scooter-scroll-mover" id="scooterScrollMover">
+                        <img
+                            src="images/modern/vx2-black-scroll.png"
+                            alt="EVYGO Stealth Black Electric Scooter"
+                            class="scooter-scroll-img"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             3. MISSION / ABOUT SECTION (Mockup "Nossa missão é...")
+             ============================================================ -->
+        <section class="modern-section modern-section-light">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <!-- Left: Overlapping Photos -->
+                    <div class="col-lg-6">
+                        <div class="modern-mission-visuals">
+                            <div class="modern-mission-img-main">
+                                <img src="vida/Accl-Desktop.webp" alt="EVYGO Smart Electric Ride">
+                            </div>
+                            <div class="modern-mission-img-overlap">
+                                <img src="vida/fast-charging-desktop.png" alt="EVYGO Fast Charging Experience">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: About EVYGO Details -->
+                    <div class="col-lg-6">
+                        <h2 class="modern-section-title">Welcome to EVYGO</h2>
+                        <p class="modern-section-desc">
+                            <strong>EVYGO - Electric Bike Rental</strong> is dedicated to revolutionizing urban transportation with electric bike rentals that are convenient, cost-effective, and environmentally responsible. We aim to provide a seamless riding experience while contributing to a greener tomorrow.
+                        </p>
+
+                        <!-- Highlight Grid -->
+                        <div class="modern-mission-feature-grid">
+                            <div class="modern-feature-mini">
+                                <div class="modern-feature-mini-icon">
+                                    <i class="icofont-battery-full"></i>
+                                </div>
+                                <div class="modern-feature-mini-content">
+                                    <h5>Swappable Battery</h5>
+                                    <p>Quick battery replacement for non-stop rides.</p>
+                                </div>
+                            </div>
+                            <div class="modern-feature-mini">
+                                <div class="modern-feature-mini-icon">
+                                    <i class="icofont-shield-alt"></i>
+                                </div>
+                                <div class="modern-feature-mini-content">
+                                    <h5>Maintenance & Support</h5>
+                                    <p>Service assistance included with every rental.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Check List -->
+                        <ul class="modern-check-list">
+                            <li><i class="fa fa-check-circle"></i> Affordable electric travel with no petrol costs</li>
+                            <li><i class="fa fa-check-circle"></i> Flexible weekly rental plans</li>
+                            <li><i class="fa fa-check-circle"></i> Reliable and well-maintained bikes</li>
+                            <li><i class="fa fa-check-circle"></i> Easy and simple booking process</li>
+                        </ul>
+
+                        <a href="contact.html" class="modern-btn-pill-dark">
+                            Explore More <i class="fa fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             3. KEY METRICS / STATS ROW (Mockup 650m / 564+ / 125k)
+             ============================================================ -->
+        <section class="modern-stats-section">
+            <div class="container">
+                <div class="modern-stats-grid">
+                    <div class="modern-stat-card">
+                        <div class="modern-stat-number"><span class="timer" data-to="500" data-speed="2500">500</span>+</div>
+                        <div class="modern-stat-label">Happy Customers</div>
+                        <div class="modern-stat-sub">Commuters & delivery partners</div>
+                    </div>
+                    <div class="modern-stat-card">
+                        <div class="modern-stat-number"><span class="timer" data-to="200" data-speed="2500">200</span>+</div>
+                        <div class="modern-stat-label">Fast Charging Points</div>
+                        <div class="modern-stat-sub">Accessible network points</div>
+                    </div>
+                    <div class="modern-stat-card">
+                        <div class="modern-stat-number"><span class="timer" data-to="100" data-speed="2500">100</span>+</div>
+                        <div class="modern-stat-label">Service Stations</div>
+                        <div class="modern-stat-sub">On-ground assistance centers</div>
+                    </div>
+                    <div class="modern-stat-card">
+                        <div class="modern-stat-number"><span class="timer" data-to="1" data-speed="1500">1</span></div>
+                        <div class="modern-stat-label">Country</div>
+                        <div class="modern-stat-sub">Serving India with green mobility</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             4. BIG SHOWCASE VIDEO SECTION (Scroll-driven expanding card)
+             ============================================================ -->
+        <section class="modern-showcase-section" id="showcaseVideoSection">
+            <div class="showcase-sticky-wrapper">
+                <div class="showcase-expand-card" id="showcaseExpandCard">
+                    <video
+                        id="showcaseInlineVideo"
+                        class="showcase-video-player"
+                        src="demo/video-project-2.mp4"
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="auto"
+                    ></video>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             5. ADVANTAGES SECTION (Mockup "Quais são as vantagens...")
+             ============================================================ -->
+        <section class="modern-advantages-section">
+            <div class="container">
+                <div class="modern-header-center">
+                    <h2 class="modern-section-title">Why choose EVYGO?</h2>
+                    <p class="modern-section-desc">Drive Electric for a Cleaner, and Brighter Future</p>
+                </div>
+
+                <div class="modern-advantages-grid">
+                    <!-- Left Column: 3 Features -->
+                    <div class="modern-advantage-col left-col">
+                        <div class="modern-adv-card left-side">
+                            <div class="modern-adv-info">
+                                <h4>Affordable Travel</h4>
+                                <p>Affordable electric travel with no petrol costs.</p>
+                            </div>
+                            <div class="modern-adv-icon">
+                                <i class="icofont-money-bag"></i>
+                            </div>
+                        </div>
+
+                        <div class="modern-adv-card left-side">
+                            <div class="modern-adv-info">
+                                <h4>Reliable Bikes</h4>
+                                <p>Reliable and well-maintained bikes ready for daily commutes.</p>
+                            </div>
+                            <div class="modern-adv-icon">
+                                <i class="fa-solid fa-motorcycle fa-motorcycle"></i>
+                            </div>
+                        </div>
+
+                        <div class="modern-adv-card left-side">
+                            <div class="modern-adv-info">
+                                <h4>Zero Fuel Costs</h4>
+                                <p>Zero fuel costs and smooth electric performance always.</p>
+                            </div>
+                            <div class="modern-adv-icon">
+                                <i class="icofont-leaf"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center Column: Interactive 3D Scooter Model -->
+                    <div class="modern-adv-center-img">
+                        <model-viewer
+                            id="scooterViewer"
+                            src="vida/scooter_white.glb"
+                            alt="EVYGO 3D Electric Scooter"
+                            auto-rotate
+                            rotation-per-second="26deg"
+                            camera-controls
+                            touch-action="pan-y"
+                            disable-zoom
+                            shadow-intensity="1.2"
+                            shadow-softness="0.9"
+                            exposure="1.05"
+                            camera-orbit="35deg 75deg 103%"
+                            camera-target="0m 0m 0m"
+                            min-camera-orbit="-Infinity 60deg 103%"
+                            max-camera-orbit="Infinity 90deg 103%"
+                            min-field-of-view="auto"
+                            max-field-of-view="auto"
+                            disable-pan
+                            interaction-prompt="none"
+                            loading="eager"
+                            reveal="auto"
+                        >
+                        </model-viewer>
+                    </div>
+
+                    <!-- Right Column: 3 Features -->
+                    <div class="modern-advantage-col right-col">
+                        <div class="modern-adv-card right-side">
+                            <div class="modern-adv-icon">
+                                <i class="icofont-calendar"></i>
+                            </div>
+                            <div class="modern-adv-info">
+                                <h4>Flexible Plans</h4>
+                                <p>Flexible weekly rental plans for delivery and regular riders.</p>
+                            </div>
+                        </div>
+
+                        <div class="modern-adv-card right-side">
+                            <div class="modern-adv-icon">
+                                <i class="icofont-battery-full"></i>
+                            </div>
+                            <div class="modern-adv-info">
+                                <h4>Swappable Battery</h4>
+                                <p>Swappable battery system for quick replacement.</p>
+                            </div>
+                        </div>
+
+                        <div class="modern-adv-card right-side">
+                            <div class="modern-adv-icon">
+                                <i class="icofont-flash"></i>
+                            </div>
+                            <div class="modern-adv-info">
+                                <h4>Portable Charging</h4>
+                                <p>Portable charging facility for convenient charging anywhere.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             6. PROMO STRIP (Mockup "Projetado para você" Banner)
+             ============================================================ -->
+        <section class="modern-banner-section">
+            <div class="container">
+                <div class="modern-promo-banner">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-7">
+                            <span class="modern-promo-tag">Designed For You</span>
+                            <h2 class="modern-promo-title">Perfect for Delivery Partners</h2>
+                            <p class="modern-promo-desc">
+                                EvyGo bikes are ideal for delivery riders working with leading quick-commerce and grocery
+                                platforms. Our bikes support partners working with Zepto, Blinkit, BigBasket, Instamart, and other
+                                delivery services. Electric bikes help delivery partners save significant fuel costs every month.
+                            </p>
+                            <a href="contact.html" class="modern-btn-pill-dark">
+                                Explore Plans <i class="fa fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="modern-promo-rider-img">
+                                <img src="images/modern/cta-rider.jpg" alt="Delivery Partner on EVYGO Bike">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             7. DELIVERY PARTNERS MARQUEE
+             ============================================================ -->
+        <section class="jarallax text-light pt30 pb30" style="background: #111317;">
+            <div class="d-flex">
+                <div class="de-marquee-list">
+                    <div class="d-item">
+                        <span class="d-item-txt">Swiggy</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                        <span class="d-item-txt">Zomato</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                        <span class="d-item-txt">Zepto</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                        <span class="d-item-txt">Blinkit</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                        <span class="d-item-txt">Big Basket</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                        <span class="d-item-txt">Instamart</span>
+                        <span class="d-item-display"><i class="d-item-block" style="background:#f2541b;"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             8. RENTAL PLANS (Mockup "Artigo recente / Blog cards" layout)
+             ============================================================ -->
+        <section class="modern-plans-section">
+            <div class="container">
+                <div class="modern-plans-header">
+                    <div>
+                        <h2 class="modern-section-title mb-0">Rental Plans</h2>
+                    </div>
+                    <div>
+                        <a href="services.html" class="modern-btn-outline-pill">
+                            All Plans <i class="fa fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Plan 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <a href="services.html" class="text-decoration-none text-reset d-block">
+                            <div class="modern-plan-preview-box">
+                                <img src="images/evgo/evgo4.png" class="img-fluid rounded-10 mb-2" alt="Short Term Users" style="width: 100%; display: block;">
+                                <h5 class="text-dark py-2 mb-0" style="font-weight: 700; font-size: 18px;">Short Term Users</h5>
+                            </div>
+                        </a>
+                        <p class="np-bottom text-muted" style="font-size: 15px; line-height: 1.6;">Weekly rentals for delivery riders and short-term users</p>
+                    </div>
+
+                    <!-- Plan 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <a href="services.html" class="text-decoration-none text-reset d-block">
+                            <div class="modern-plan-preview-box">
+                                <img src="images/evgo/evgo2.png" class="img-fluid rounded-10 mb-2" alt="Long Term Riders" style="width: 100%; display: block;">
+                                <h5 class="text-dark py-2 mb-0" style="font-weight: 700; font-size: 18px;">Long Term Riders</h5>
+                            </div>
+                        </a>
+                        <p class="np-bottom text-muted" style="font-size: 15px; line-height: 1.6;">Long-term rentals for regular riders</p>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <a href="services.html" class="text-decoration-none text-reset d-block">
+                            <div class="modern-plan-preview-box">
+                                <img src="images/evgo/evgo1.png" class="img-fluid rounded-10 mb-2" alt="Maintenance & Support" style="width: 100%; display: block;">
+                                <h5 class="text-dark py-2 mb-0" style="font-weight: 700; font-size: 18px;">Maintenance & Support</h5>
+                            </div>
+                        </a>
+                        <p class="np-bottom text-muted" style="font-size: 15px; line-height: 1.6;">Maintenance support included with rentals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             9. TESTIMONIALS SECTION
+             ============================================================ -->
+        <section class="modern-section modern-section-light">
+            <div class="container">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-12 text-center">
+                        <h2 class="modern-section-title">Our Happy Customers</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="owl-carousel owl-theme wow fadeInUp" id="testimonial-carousel">
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>DEVA</div>
+                                    </div>
+                                    <p>"Switching to an EVYGO electric scooter has been a game-changer for me. Not only am I saving money on fuel, but the smooth and silent ride has made commuting a pleasure."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>RANJITH</div>
+                                    </div>
+                                    <p>"I was skeptical at first, but after riding my EVYGO electric bike for a few months, I'm amazed by its performance and efficiency. Plus, knowing I'm reducing my carbon footprint feels great!"</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>KARTHICK</div>
+                                    </div>
+                                    <p>"As a busy professional, convenience is key for me. With an EVYGO, I can charge at home overnight and wake up to a full battery every morning. It saves me time."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>VENKAT</div>
+                                    </div>
+                                    <p>"One of the best decisions I've made for my family's future is investing in an EVYGO electric scooter. It's spacious, safe, and environmentally friendly. We love taking rides."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>CHIRANJEEVI</div>
+                                    </div>
+                                    <p>"Being an early adopter of EVYGO electric scooters, I've seen the technology evolve rapidly. Today's electric scooters are more advanced, affordable, and accessible than ever before."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>RAMESH</div>
+                                    </div>
+                                    <p>"Living in a city with strict emissions regulations, owning an EVYGO electric scooter has been a lifesaver. No more worrying about fines or restrictions, just clean and worry-free riding."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>Daniel</div>
+                                    </div>
+                                    <p>"I used to dread long rides because of frequent stops for charging, but with my EVYGO electric scooter, I can travel farther with fewer breaks. It's redefined commuting for me."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="de_testi s2">
+                                <blockquote>
+                                    <div class="de-rating-ext absolute top-20px end-30px">
+                                        <span class="d-stars">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </span>
+                                    </div>
+                                    <div class="de_testi_by">
+                                        <div>SURYA</div>
+                                    </div>
+                                    <p>"Being able to charge my EVYGO electric scooter at home has been a game-changer. It's incredibly convenient and fits seamlessly into my daily routine."</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             10. FAQ ACCORDION SECTION
+             ============================================================ -->
+        <section class="modern-faq-section">
+            <div class="container">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-8">
+                        <h2 class="modern-section-title">Any questions?</h2>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="modern-btn-outline-pill" href="contact.html">
+                            More questions <i class="fa fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Column 1 -->
+                    <div class="col-lg-6">
+                        <div class="modern-accordion-card active">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>What is EvyGo?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                EvyGo is an electric bike rental service that provides affordable, eco-friendly, and reliable bikes for daily commuting and delivery purposes.
+                            </div>
+                        </div>
+
+                        <div class="modern-accordion-card">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>Who can use EvyGo bikes?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                EvyGo bikes are suitable for delivery partners, students, office commuters, and anyone looking for a cost-effective and convenient travel option.
+                            </div>
+                        </div>
+
+                        <div class="modern-accordion-card">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>How does renting an electric bike work?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                You can choose a rental plan, complete a simple booking process, and start using the bike. Maintenance support is included for a smooth and hassle-free experience.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="col-lg-6">
+                        <div class="modern-accordion-card">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>What rental plans are available?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                EvyGo offers flexible rental options including weekly plans for short-term needs and long-term plans for regular riders.
+                            </div>
+                        </div>
+
+                        <div class="modern-accordion-card">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>Are there any fuel costs?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                No, EvyGo bikes are fully electric, so you don’t need to spend money on petrol, helping you save significantly on daily travel costs.
+                            </div>
+                        </div>
+
+                        <div class="modern-accordion-card">
+                            <button class="modern-accordion-btn" type="button">
+                                <span>What is a swappable battery system?</span>
+                                <span class="modern-accordion-icon"><i class="fa fa-chevron-down"></i></span>
+                            </button>
+                            <div class="modern-accordion-body">
+                                A swappable battery system allows you to quickly replace a discharged battery with a charged one, so you can continue riding without waiting for long charging times.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             11. EV BENEFITS MARQUEE (Signature Flame Orange Banner)
+             ============================================================ -->
+        <section class="pt30 pb30 studio-accent-marquee">
+            <div class="d-flex">
+                <div class="de-marquee-list">
+                    <div class="d-item">
+                        <span class="d-item-txt">Zero Emissions</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Lower Costs</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Instant Torque</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Regenerative Braking</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Quiet Operation</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Advanced Technology</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Longer Range</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Charging Flexibility</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Environmental Benefits</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                        <span class="d-item-txt">Variety of Models</span>
+                        <span class="d-item-display"><i class="d-item-block bg-white"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             12. FOOTER (Deep Charcoal Black)
+             ============================================================ -->
+        <footer class="modern-footer">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Column 1: About & Social -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="modern-footer-logo">
+                            <img src="images/logo-white.png" alt="EVYGO">
+                        </div>
+                        <p>
+                            EvyGo provides reliable electric bike rentals designed for modern city travel and delivery
+                            professionals. Our EV bikes are affordable, eco-friendly, and built for daily commuting. Whether you
+                            are a delivery partner, student, or office commuter, EvyGo helps you travel smarter with zero fuel
+                            costs and smooth electric performance.
+                        </p>
+                        <div class="modern-social-links">
+                            <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Company -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5>Company</h5>
+                        <ul class="modern-footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Rental Plans -->
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5>Rental Plans</h5>
+                        <ul class="modern-footer-links">
+                            <li><a href="#">Short Term</a></li>
+                            <li><a href="#">Long Term</a></li>
+                            <li><a href="#">Maintenance</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact Info -->
+                    <div class="col-lg-4 col-md-6">
+                        <h5>Contact Us</h5>
+                        <div class="modern-contact-item">
+                            <div class="label"><i class="icofont-location-pin"></i> Evygo Mobility Private Limited</div>
+                            <p class="mb-0">
+                                No. 8, 6th Street, LIC Colony, Pammal, Kanchipuram District, Tamil Nadu - 600075, India.
+                            </p>
+                        </div>
+                        <div class="modern-contact-item">
+                            <div class="label"><i class="icofont-envelope"></i> Send a Message</div>
+                            <a href="mailto:info@evygo.in">info@evygo.in</a>
+                        </div>
+                        <div class="modern-contact-item">
+                            <div class="label"><i class="icofont-phone"></i> Make a Phone Call</div>
+                            <a href="tel:9940241915">9940241915</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subfooter -->
+                <div class="modern-subfooter">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                            <p>&copy; <span id="modern-year"></span> EvyGo. All rights reserved.</p>
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <p>Designed by <a href="tel:9094755775">Deshva Website Design and Hosting Service.</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Javascript Files ================================================== -->
+    <script src="js/plugins.js"></script>
+    <script src="js/designesia.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/custom-marquee.js"></script>
+    <script src="js/custom-swiper-2.js"></script>
+    <script src="js/modern-home.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Unused >100MB raw 3D source exports (GitHub rejects files >100MB; optimized scooter_*.glb files are tracked)
+vida/Meshy_AI_*.glb
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
