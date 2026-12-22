@@ -17,7 +17,7 @@
     <link href="css/coloring.css" rel="stylesheet" type="text/css">
     <!-- Color Scheme & Modern UI -->
     <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css">
-    <link href="css/modern-home.css?v=18" rel="stylesheet" type="text/css">
+    <link href="css/modern-home.css?v=25" rel="stylesheet" type="text/css">
     <link href="css/scroll-animations.css?v=1" rel="stylesheet" type="text/css">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -46,9 +46,9 @@
         <div id="de-loader"></div>
 
         <!-- ============================================================
-             1. HEADER & HERO SECTION (Exact VIDA-Style Clean Studio Layout)
+             1. HEADER & HERO SECTION (Bright Eco-Mobility Hero)
              ============================================================ -->
-        <header class="modern-header vida-top-header">
+        <header class="modern-header vida-top-header eco-header">
             <div class="modern-nav-bar">
                 <div class="de-flex">
                     <!-- Logo -->
@@ -80,8 +80,8 @@
 
                     <!-- Contact & Action -->
                     <div class="modern-header-contact">
-                        <a href="tel:+919940241915" class="modern-btn-pill-dark">
-                            Rent Now <i class="fa fa-arrow-right"></i>
+                        <a href="tel:+919940241915" class="modern-btn-pill-dark eco-nav-cta">
+                            Rent Now <i class="fa-solid fa-arrow-right"></i>
                         </a>
                         <span id="menu-btn" class="d-lg-none"></span>
                     </div>
@@ -89,65 +89,142 @@
             </div>
         </header>
 
-        <section class="modern-hero-section studio-hero" id="studioHero">
+        <section class="modern-hero-section studio-hero eco-hero" id="studioHero">
             <div class="container studio-stage-container">
                 <div class="studio-split-grid">
                     <!-- Left Side: Editorial Headline & Primary CTA -->
                     <div class="studio-hero-left">
                         <div class="studio-brand-pill">
-                            <img src="images/evgo/logo.png" alt="EVYGO">
-                            <span>CHENNAI'S EV RENTAL</span>
+                            <span class="brand-leaf-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19.8 4.2C14.2 4.1 8.9 6.2 6.2 10.6C4.7 13 4.5 16.1 5.4 18.6C5.6 19.1 6.2 19.2 6.6 18.8C9.3 15.8 12.6 13.5 16.3 12C12.7 14.3 9.7 17.3 7.6 20.6C10.9 21.1 14.6 19.9 17 17.3C19.8 14.3 20.6 9.3 19.8 4.2Z" fill="#18a81e"/>
+                                </svg>
+                            </span>
+                            <strong class="brand-pill-name">EVYGO</strong>
+                            <span class="brand-pill-sep" aria-hidden="true"></span>
+                            <span class="brand-pill-tagline">CHENNAI'S EV RENTAL</span>
                         </div>
-                        <p class="studio-eyebrow">RECOGNIZED AS THE</p>
+
+                        <p class="studio-eyebrow eco-eyebrow-left">RECOGNIZED AS THE</p>
+
                         <h1 class="studio-display-title">
-                            <span>MOST TRUSTED</span>
-                            <span>EV BIKE RENTAL</span>
+                            <span class="hero-line-navy">MOST TRUSTED</span>
+                            <span class="hero-line-green">EV BIKE RENTAL</span>
                         </h1>
+
                         <p class="studio-side-desc">
                             Zero fuel costs, swappable batteries, and flexible weekly plans built for daily commuters &amp; delivery partners.
                         </p>
-                        <div class="studio-side-cta">
-                            <a href="contact.html" class="studio-btn-primary">
-                                Book a Ride <i class="fa fa-arrow-right"></i>
+
+                        <div class="studio-side-cta eco-cta-row">
+                            <a href="contact.html" class="studio-btn-primary eco-btn-green">
+                                Book a Ride <i class="fa-solid fa-arrow-right"></i>
                             </a>
+                            <button type="button" class="eco-btn-video" id="watchHeroVideoBtn" aria-haspopup="dialog" aria-controls="heroVideoModal">
+                                <span class="eco-play-circle" aria-hidden="true">
+                                    <svg viewBox="0 0 16 16" width="11" height="11" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4.5 2.75a.75.75 0 0 1 1.14-.64l8 5.25a.75.75 0 0 1 0 1.28l-8 5.25a.75.75 0 0 1-1.14-.64V2.75Z"/>
+                                    </svg>
+                                </span>
+                                <span>Watch Video</span>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- Center: Open Unobstructed Window for the 4K Blue & White Scooters -->
+                    <!-- Center: Open Unobstructed Window for the Blue & White Scooters -->
                     <div class="studio-hero-center-gap" aria-hidden="true"></div>
 
                     <!-- Right Side: Key Highlights & Plans CTA -->
                     <div class="studio-hero-right">
-                        <p class="studio-eyebrow">BUILT FOR EVERYDAY</p>
+                        <p class="studio-eyebrow eco-eyebrow-right">BUILT FOR EVERYDAY</p>
+
                         <h2 class="studio-right-title">
-                            <span>RIDE SMART.</span>
-                            <span>SAVE MORE.</span>
+                            <span class="hero-line-navy">RIDE SMART.</span>
+                            <span class="hero-line-green eco-underline-wrap">
+                                SAVE MORE.
+                                <svg class="eco-brush-underline" viewBox="0 0 260 16" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                                    <path d="M4 11.5C68 4.2 178 3.2 256 10.5" stroke="#1ab522" stroke-width="4" stroke-linecap="round"/>
+                                </svg>
+                            </span>
                         </h2>
 
                         <div class="studio-right-specs">
                             <div class="studio-right-spec-item">
-                                <span class="spec-val">25 Km/h</span>
-                                <span class="spec-lbl">Smooth City Top Speed</span>
+                                <div class="spec-icon-box" aria-hidden="true">
+                                    <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M6.5 24.5a13 13 0 1 1 23 0" stroke="#13a31c" stroke-width="3.2" stroke-linecap="round"/>
+                                        <path d="M18 22.5l6.2-7.8" stroke="#13a31c" stroke-width="3" stroke-linecap="round"/>
+                                        <circle cx="18" cy="23" r="2.6" fill="#13a31c"/>
+                                        <path d="M11 12.2l1.6 1.6M18 9.2v2.3M25 12.2l-1.6 1.6" stroke="#13a31c" stroke-width="2.2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <div class="spec-text-box">
+                                    <span class="spec-val">25Km/h</span>
+                                    <span class="spec-lbl">Smooth City Top Speed</span>
+                                </div>
                             </div>
+
                             <div class="studio-right-spec-item">
-                                <span class="spec-val">360 WH</span>
-                                <span class="spec-lbl">Quick Swappable Battery</span>
+                                <div class="spec-icon-box" aria-hidden="true">
+                                    <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="11" y="7" width="14" height="23" rx="3.2" stroke="#13a31c" stroke-width="2.8"/>
+                                        <rect x="15" y="3.8" width="6" height="3.2" rx="1.2" fill="#13a31c"/>
+                                        <path d="M19.2 12.5l-4.5 6.8h3.7l-1.6 5.2 4.5-6.8h-3.7l1.6-5.2z" fill="#13a31c"/>
+                                    </svg>
+                                </div>
+                                <div class="spec-text-box">
+                                    <span class="spec-val">360 WH</span>
+                                    <span class="spec-lbl">Quick Swappable Battery</span>
+                                </div>
                             </div>
+
                             <div class="studio-right-spec-item">
-                                <span class="spec-val">Hub Motor</span>
-                                <span class="spec-lbl">Zero Fuel · Low Maintenance</span>
+                                <div class="spec-icon-box" aria-hidden="true">
+                                    <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M18 7.5a2.4 2.4 0 0 1 2.4 2l.3 1.5c.8.2 1.6.5 2.3.9l1.3-.9a2.4 2.4 0 0 1 3.3.3l.9.9a2.4 2.4 0 0 1 .3 3.3l-.9 1.3c.4.7.7 1.5.9 2.3l1.5.3a2.4 2.4 0 0 1 2 2.4v1.2a2.4 2.4 0 0 1-2 2.4l-1.5.3c-.2.8-.5 1.6-.9 2.3l.9 1.3a2.4 2.4 0 0 1-.3 3.3l-.9.9a2.4 2.4 0 0 1-3.3.3l-1.3-.9c-.7.4-1.5.7-2.3.9l-.3 1.5a2.4 2.4 0 0 1-2.4 2h-1.2a2.4 2.4 0 0 1-2.4-2l-.3-1.5a8.5 8.5 0 0 1-2.3-.9l-1.3.9a2.4 2.4 0 0 1-3.3-.3l-.9-.9a2.4 2.4 0 0 1-.3-3.3l.9-1.3a8.5 8.5 0 0 1-.9-2.3l-1.5-.3a2.4 2.4 0 0 1-2-2.4v-1.2a2.4 2.4 0 0 1 2-2.4l1.5-.3c.2-.8.5-1.6.9-2.3l-.9-1.3a2.4 2.4 0 0 1 .3-3.3l.9-.9a2.4 2.4 0 0 1 3.3-.3l1.3.9c.7-.4 1.5-.7 2.3-.9l.3-1.5a2.4 2.4 0 0 1 2.4-2H18Z" transform="scale(0.86) translate(3.5, 0.5)" fill="#13a31c"/>
+                                        <circle cx="18" cy="18.2" r="4.3" fill="#ffffff"/>
+                                    </svg>
+                                </div>
+                                <div class="spec-text-box">
+                                    <span class="spec-val">Hub Motor</span>
+                                    <span class="spec-lbl">Zero Fuel · Low Maintenance</span>
+                                </div>
                             </div>
                         </div>
 
                         <div class="studio-side-cta studio-side-cta-right">
-                            <a href="services.html" class="studio-btn-ghost">
-                                Explore Plans <i class="fa fa-arrow-right"></i>
+                            <a href="services.html" class="studio-btn-ghost eco-btn-plans">
+                                Explore Plans <i class="fa-solid fa-arrow-right"></i>
                             </a>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Smooth Sweeping Curved White Wave + Green Corner Accent -->
+            <div class="studio-hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 112" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="evygoWaveGreen" x1="0%" y1="0%" x2="100%" y2="30%">
+                            <stop offset="0%" stop-color="#22c329"/>
+                            <stop offset="100%" stop-color="#0b8c15"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M0,18 C80,44 164,68 256,84 L0,112 Z" fill="url(#evygoWaveGreen)"/>
+                    <path d="M0,84 C140,42 350,62 720,66 C1110,70 1300,48 1440,6 L1440,112 L0,112 Z" fill="#ffffff"/>
+                </svg>
+            </div>
         </section>
+
+        <!-- Hero Watch Video Modal -->
+        <div class="modern-video-modal" id="heroVideoModal" role="dialog" aria-modal="true" aria-label="EVYGO Showcase Video">
+            <div class="modern-video-content">
+                <button type="button" class="modern-video-close" id="closeHeroVideoBtn" aria-label="Close video">&times;</button>
+                <video id="heroModalVideo" controls playsinline preload="none" style="width: 100%; display: block;">
+                    <source src="demo/video-project-2.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
 
         <!-- ============================================================
              1B. INFINITE PARTNER LOGOS MARQUEE (Right After Hero)
@@ -209,19 +286,13 @@
              ============================================================ -->
         <section class="scooter-scroll-section" id="scooterScrollSection">
             <div class="scooter-scroll-sticky" id="scooterScrollSticky">
-                <!-- Subtle Champagne-Gold Geometric Peaks Backdrop (Matching Reference) -->
-                <div class="scooter-scroll-peaks" aria-hidden="true">
-                    <svg viewBox="0 0 1440 520" preserveAspectRatio="none">
-                        <defs>
-                            <linearGradient id="goldPeakGrad" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0%" stop-color="#f7e3b5" stop-opacity="0.62" />
-                                <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-                            </linearGradient>
-                        </defs>
-                        <polygon points="80,520 310,70 540,520" fill="url(#goldPeakGrad)" />
-                        <polygon points="480,520 720,40 960,520" fill="url(#goldPeakGrad)" />
-                        <polygon points="900,520 1130,70 1360,520" fill="url(#goldPeakGrad)" />
-                    </svg>
+                <!-- Sleek Showroom Studio Backdrop (Replaces Beige Triangles) -->
+                <div class="scooter-scroll-backdrop" aria-hidden="true">
+                    <div class="scooter-backdrop-glow"></div>
+                    <div class="scooter-backdrop-grid"></div>
+                    <div class="scooter-backdrop-watermark">STEALTH</div>
+                    <div class="scooter-backdrop-rays"></div>
+                    <div class="scooter-backdrop-floor"></div>
                 </div>
 
                 <!-- Centered Editorial Title -->
@@ -405,6 +476,8 @@
                         <model-viewer
                             id="scooterViewer"
                             src="vida/scooter_white.glb"
+                            poster="vida/matte-white-bike.png"
+                            seamless-poster
                             alt="EVYGO 3D Electric Scooter"
                             auto-rotate
                             rotation-per-second="26deg"
@@ -425,7 +498,9 @@
                             loading="eager"
                             reveal="auto"
                         >
+                            <img slot="poster" src="vida/matte-white-bike.png" alt="EVYGO Electric Scooter" class="scooter-fallback-img">
                         </model-viewer>
+                        <img src="vida/matte-white-bike.png" alt="EVYGO Electric Scooter" class="scooter-fallback-img scooter-static-fallback" id="scooterStaticFallback" hidden>
                     </div>
 
                     <!-- Right Column: 3 Features -->
@@ -496,7 +571,7 @@
         <!-- ============================================================
              7. DELIVERY PARTNERS MARQUEE
              ============================================================ -->
-        <section class="jarallax text-light pt30 pb30" style="background: #111317;">
+        <section class="jarallax text-light partners-ticker-compact" style="background: #111317;">
             <div class="d-flex">
                 <div class="de-marquee-list">
                     <div class="d-item">
@@ -571,171 +646,264 @@
         </section>
 
         <!-- ============================================================
-             9. TESTIMONIALS SECTION
+             9. TESTIMONIALS SECTION (CardSpotlight + Auto-Scroll)
              ============================================================ -->
-        <section class="modern-section modern-section-light">
+        <section class="modern-section spotlight-testimonials-section" aria-label="Customer testimonials">
             <div class="container">
                 <div class="row align-items-center mb-5">
                     <div class="col-lg-12 text-center">
-                        <h2 class="modern-section-title">Our Happy Customers</h2>
+                        <h2 class="modern-section-title spotlight-section-title">Our Happy Customers</h2>
+                        <p class="spotlight-section-sub">Trusted by daily commuters &amp; delivery partners across Chennai</p>
                     </div>
                 </div>
             </div>
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="owl-carousel owl-theme wow fadeInUp" id="testimonial-carousel">
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>DEVA</div>
-                                    </div>
-                                    <p>"Switching to an EVYGO electric scooter has been a game-changer for me. Not only am I saving money on fuel, but the smooth and silent ride has made commuting a pleasure."</p>
-                                </blockquote>
+
+            <div class="spotlight-marquee-viewport">
+                <div class="spotlight-marquee-track" id="spotlightTestimonialTrack">
+                    <!-- Set 1 -->
+                    <div class="spotlight-marquee-group">
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>RANJITH</div>
-                                    </div>
-                                    <p>"I was skeptical at first, but after riding my EVYGO electric bike for a few months, I'm amazed by its performance and efficiency. Plus, knowing I'm reducing my carbon footprint feels great!"</p>
-                                </blockquote>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">DEVA</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Switching to an EVYGO electric scooter has been a game-changer for me. Not only am I saving money on fuel, but the smooth and silent ride has made commuting a pleasure."</p>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>KARTHICK</div>
-                                    </div>
-                                    <p>"As a busy professional, convenience is key for me. With an EVYGO, I can charge at home overnight and wake up to a full battery every morning. It saves me time."</p>
-                                </blockquote>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>VENKAT</div>
-                                    </div>
-                                    <p>"One of the best decisions I've made for my family's future is investing in an EVYGO electric scooter. It's spacious, safe, and environmentally friendly. We love taking rides."</p>
-                                </blockquote>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">RANJITH</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"I was skeptical at first, but after riding my EVYGO electric bike for a few months, I'm amazed by its performance and efficiency. Plus, knowing I'm reducing my carbon footprint feels great!"</p>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>CHIRANJEEVI</div>
-                                    </div>
-                                    <p>"Being an early adopter of EVYGO electric scooters, I've seen the technology evolve rapidly. Today's electric scooters are more advanced, affordable, and accessible than ever before."</p>
-                                </blockquote>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>RAMESH</div>
-                                    </div>
-                                    <p>"Living in a city with strict emissions regulations, owning an EVYGO electric scooter has been a lifesaver. No more worrying about fines or restrictions, just clean and worry-free riding."</p>
-                                </blockquote>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">KARTHICK</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"As a busy professional, convenience is key for me. With an EVYGO, I can charge at home overnight and wake up to a full battery every morning. It saves me time."</p>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>Daniel</div>
-                                    </div>
-                                    <p>"I used to dread long rides because of frequent stops for charging, but with my EVYGO electric scooter, I can travel farther with fewer breaks. It's redefined commuting for me."</p>
-                                </blockquote>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
                             </div>
-                        </div>
-                        <div class="item">
-                            <div class="de_testi s2">
-                                <blockquote>
-                                    <div class="de-rating-ext absolute top-20px end-30px">
-                                        <span class="d-stars">
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                            <i class="fa fa-star"></i>
-                                        </span>
-                                    </div>
-                                    <div class="de_testi_by">
-                                        <div>SURYA</div>
-                                    </div>
-                                    <p>"Being able to charge my EVYGO electric scooter at home has been a game-changer. It's incredibly convenient and fits seamlessly into my daily routine."</p>
-                                </blockquote>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">VENKAT</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"One of the best decisions I've made for my family's future is investing in an EVYGO electric scooter. It's spacious, safe, and environmentally friendly. We love taking rides."</p>
                             </div>
-                        </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">CHIRANJEEVI</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Being an early adopter of EVYGO electric scooters, I've seen the technology evolve rapidly. Today's electric scooters are more advanced, affordable, and accessible than ever before."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">RAMESH</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Living in a city with strict emissions regulations, owning an EVYGO electric scooter has been a lifesaver. No more worrying about fines or restrictions, just clean and worry-free riding."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">DANIEL</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"I used to dread long rides because of frequent stops for charging, but with my EVYGO electric scooter, I can travel farther with fewer breaks. It's redefined commuting for me."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">SURYA</span>
+                                    <span class="card-spotlight-stars" aria-label="5 out of 5 stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Being able to charge my EVYGO electric scooter at home has been a game-changer. It's incredibly convenient and fits seamlessly into my daily routine."</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Set 2 (Seamless loop duplicate) -->
+                    <div class="spotlight-marquee-group" aria-hidden="true">
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">DEVA</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Switching to an EVYGO electric scooter has been a game-changer for me. Not only am I saving money on fuel, but the smooth and silent ride has made commuting a pleasure."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">RANJITH</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"I was skeptical at first, but after riding my EVYGO electric bike for a few months, I'm amazed by its performance and efficiency. Plus, knowing I'm reducing my carbon footprint feels great!"</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">KARTHICK</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"As a busy professional, convenience is key for me. With an EVYGO, I can charge at home overnight and wake up to a full battery every morning. It saves me time."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">VENKAT</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"One of the best decisions I've made for my family's future is investing in an EVYGO electric scooter. It's spacious, safe, and environmentally friendly. We love taking rides."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">CHIRANJEEVI</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Being an early adopter of EVYGO electric scooters, I've seen the technology evolve rapidly. Today's electric scooters are more advanced, affordable, and accessible than ever before."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">RAMESH</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Living in a city with strict emissions regulations, owning an EVYGO electric scooter has been a lifesaver. No more worrying about fines or restrictions, just clean and worry-free riding."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">DANIEL</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"I used to dread long rides because of frequent stops for charging, but with my EVYGO electric scooter, I can travel farther with fewer breaks. It's redefined commuting for me."</p>
+                            </div>
+                        </article>
+
+                        <article class="card-spotlight" data-spotlight-card>
+                            <div class="card-spotlight-overlay" aria-hidden="true">
+                                <canvas class="card-spotlight-canvas"></canvas>
+                            </div>
+                            <div class="card-spotlight-content">
+                                <div class="card-spotlight-head">
+                                    <span class="card-spotlight-name">SURYA</span>
+                                    <span class="card-spotlight-stars">
+                                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                    </span>
+                                </div>
+                                <p class="card-spotlight-quote">"Being able to charge my EVYGO electric scooter at home has been a game-changer. It's incredibly convenient and fits seamlessly into my daily routine."</p>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
@@ -946,6 +1114,6 @@
     <script src="js/swiper.js"></script>
     <script src="js/custom-marquee.js"></script>
     <script src="js/custom-swiper-2.js"></script>
-    <script src="js/modern-home.js?v=5"></script>
+    <script src="js/modern-home.js?v=8"></script>
 </body>
 </html>

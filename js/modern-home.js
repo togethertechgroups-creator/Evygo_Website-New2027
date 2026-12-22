@@ -200,6 +200,51 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
+  // Hero Watch Video Modal
+  const watchHeroBtn = document.getElementById('watchHeroVideoBtn');
+  const heroVideoModal = document.getElementById('heroVideoModal');
+  const closeHeroVideoBtn = document.getElementById('closeHeroVideoBtn');
+  const heroModalVideo = document.getElementById('heroModalVideo');
+
+  if (watchHeroBtn && heroVideoModal) {
+    function openHeroVideo() {
+      heroVideoModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      if (heroModalVideo) {
+        heroModalVideo.currentTime = 0;
+        heroModalVideo.play().catch(function () {});
+      }
+      if (closeHeroVideoBtn) {
+        closeHeroVideoBtn.focus();
+      }
+    }
+
+    function closeHeroVideo() {
+      heroVideoModal.classList.remove('active');
+      document.body.style.overflow = '';
+      if (heroModalVideo) {
+        heroModalVideo.pause();
+        heroModalVideo.currentTime = 0;
+      }
+      watchHeroBtn.focus();
+    }
+
+    watchHeroBtn.addEventListener('click', openHeroVideo);
+    if (closeHeroVideoBtn) {
+      closeHeroVideoBtn.addEventListener('click', closeHeroVideo);
+    }
+    heroVideoModal.addEventListener('click', function (e) {
+      if (e.target === heroVideoModal) {
+        closeHeroVideo();
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && heroVideoModal.classList.contains('active')) {
+        closeHeroVideo();
+      }
+    });
+  }
+
   // Current year for footer
   const yearEl = document.getElementById('modern-year');
   if (yearEl) {
@@ -283,13 +328,70 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // =========================================================================
-  // 3D Scooter - 360 Rotation on Mouse Wheel & Lock Size (Zero Zoom)
+  // 3D Scooter - 360 Rotation, Guaranteed Paint & Graceful Fallback
   // =========================================================================
   const scooterViewer = document.getElementById('scooterViewer');
+  const scooterStaticFallback = document.getElementById('scooterStaticFallback');
   if (scooterViewer) {
-    // Ensure continuous auto-rotate is active
-    scooterViewer.autoRotate = true;
-    scooterViewer.rotationPerSecond = '26deg';
+    let modelLoaded = false;
+
+    function showStaticFallback() {
+      if (scooterStaticFallback) {
+        scooterViewer.style.display = 'none';
+        scooterStaticFallback.hidden = false;
+      }
+    }
+
+    function activateViewer(dismissPosterNow) {
+      scooterViewer.autoRotate = true;
+      scooterViewer.rotationPerSecond = '26deg';
+      if (dismissPosterNow && typeof scooterViewer.dismissPoster === 'function') {
+        scooterViewer.dismissPoster();
+      }
+      if (scooterStaticFallback) {
+        scooterStaticFallback.hidden = true;
+      }
+      scooterViewer.style.display = 'block';
+    }
+
+    activateViewer(false);
+
+    scooterViewer.addEventListener('load', function () {
+      modelLoaded = true;
+      activateViewer(true);
+      // Force crisp WebGL paint after load
+      window.requestAnimationFrame(function () {
+        window.dispatchEvent(new Event('resize'));
+      });
+    });
+
+    scooterViewer.addEventListener('error', function () {
+      showStaticFallback();
+    });
+
+    scooterViewer.addEventListener('webglcontextlost', function () {
+      showStaticFallback();
+    });
+
+    // If model-viewer fails to register or load WebGL context, fall back cleanly
+    if (window.customElements && window.customElements.whenDefined) {
+      window.customElements.whenDefined('model-viewer').catch(showStaticFallback);
+    }
+
+    setTimeout(function () {
+      if (!modelLoaded && !scooterViewer.loaded) {
+        // Check if browser lacks WebGL support entirely
+        try {
+          const testCanvas = document.createElement('canvas');
+          const gl = testCanvas.getContext('webgl2') || testCanvas.getContext('webgl');
+          if (!gl) {
+            showStaticFallback();
+          }
+        } catch (err) {
+          showStaticFallback();
+        }
+      }
+    }, 6000);
 
     // Start auto-rotation as soon as section is in view
     const advantagesSec = document.querySelector('.modern-advantages-section');
@@ -368,11 +470,10 @@ document.addEventListener('DOMContentLoaded', function () {
       { selector: '.modern-feature-mini', variant: '', stagger: 95 },
       { selector: '.modern-check-list li', variant: '', stagger: 60 },
 
-      // Stats, Advantages & 3D Center
+      // Stats & Advantages (keep 3D model-viewer out of scale/opacity GPU reveal)
       { selector: '.modern-stat-card', variant: 'ev-reveal-scale', stagger: 90 },
       { selector: '.modern-adv-card.left-side', variant: 'ev-reveal-left', stagger: 100 },
       { selector: '.modern-adv-card.right-side', variant: 'ev-reveal-right', stagger: 100 },
-      { selector: '.modern-adv-center-img', variant: 'ev-reveal-scale', stagger: 0 },
 
       // Banners, Plans, Testimonials & FAQ
       { selector: '.modern-promo-banner', variant: 'ev-reveal-scale', stagger: 0 },
@@ -454,3 +555,140 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   })();
 });
+
+// =========================================================================
+// CardSpotlight + CanvasRevealEffect (Aceternity-style dot matrix spotlight)
+// Blue [59, 130, 246] & Violet [139, 92, 246], dotSize = 3, radius = 350px
+// =========================================================================
+(function initCardSpotlightEffect() {
+  const cards = document.querySelectorAll('[data-spotlight-card]');
+  if (!cards.length) return;
+
+  const prefersReduced =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const COLORS = [
+    [59, 130, 246],  // Blue-500
+    [139, 92, 246]   // Violet-500
+  ];
+  const DOT_SIZE = 3;
+  const GRID_STEP = 8;
+
+  // Deterministic pseudo-random matching shader dot-matrix shimmer feel
+  function hash2D(x, y) {
+    const n = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453123;
+    return n - Math.floor(n);
+  }
+
+  cards.forEach(function (card) {
+    const canvas = card.querySelector('.card-spotlight-canvas');
+    if (!canvas) return;
+
+    // Lazily acquire 2D canvas context only on hover so idle cards don't consume GPU layers
+    let ctx = null;
+    let rafId = null;
+    let startTime = 0;
+    let width = 0;
+    let height = 0;
+    let dots = [];
+
+    function ensureContext() {
+      if (!ctx) {
+        ctx = canvas.getContext('2d');
+      }
+      return ctx;
+    }
+
+    function resizeCanvas() {
+      const context = ensureContext();
+      if (!context) return;
+      const rect = card.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      width = Math.max(1, Math.round(rect.width));
+      height = Math.max(1, Math.round(rect.height));
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      context.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      // Precompute dot grid with deterministic phase, color, and reveal delay
+      dots = [];
+      const cols = Math.ceil(width / GRID_STEP);
+      const rows = Math.ceil(height / GRID_STEP);
+      const cx = width * 0.5;
+      const cy = height * 0.5;
+      const maxDist = Math.hypot(cx, cy) || 1;
+
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          const x = c * GRID_STEP + 2;
+          const y = r * GRID_STEP + 2;
+          const rnd = hash2D(c, r);
+          const color = COLORS[rnd > 0.48 ? 1 : 0];
+          const distRatio = Math.hypot(x - cx, y - cy) / maxDist;
+          dots.push({
+            x: x,
+            y: y,
+            r: color[0],
+            g: color[1],
+            b: color[2],
+            seed: rnd,
+            delay: distRatio * 0.25 + rnd * 0.18
+          });
+        }
+      }
+    }
+
+    function drawFrame(now) {
+      if (!ctx) return;
+      if (!startTime) startTime = now;
+      const elapsed = (now - startTime) * 0.001; // seconds
+      ctx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < dots.length; i++) {
+        const d = dots[i];
+        const reveal = prefersReduced
+          ? 1
+          : Math.max(0, Math.min(1, (elapsed - d.delay) * 5));
+        if (reveal <= 0) continue;
+
+        const twinkle = prefersReduced
+          ? 0.65
+          : 0.28 + 0.72 * Math.max(0, Math.sin(elapsed * 4.5 + d.seed * 18.0));
+        const alpha = reveal * twinkle * 0.85;
+
+        ctx.fillStyle = 'rgba(' + d.r + ',' + d.g + ',' + d.b + ',' + alpha.toFixed(3) + ')';
+        ctx.fillRect(d.x, d.y, DOT_SIZE, DOT_SIZE);
+      }
+
+      if (!prefersReduced) {
+        rafId = window.requestAnimationFrame(drawFrame);
+      }
+    }
+
+    function stopAnimation() {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      if (ctx) {
+        ctx.clearRect(0, 0, width, height);
+      }
+    }
+
+    card.addEventListener('mouseenter', function () {
+      resizeCanvas();
+      startTime = 0;
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(drawFrame);
+      }
+    });
+
+    card.addEventListener('mousemove', function (e) {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - rect.left).toFixed(1) + 'px');
+      card.style.setProperty('--my', (e.clientY - rect.top).toFixed(1) + 'px');
+    });
+
+    card.addEventListener('mouseleave', stopAnimation);
+  });
+})();
